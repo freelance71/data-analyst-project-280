@@ -87,8 +87,11 @@ Ubicar el archivo `ads.csv` en el directorio raíz del proyecto, de acuerdo con 
 ## Instrucciones de uso
 
 :one: Activar el entorno virtual.
+
 :two: Verificar la configuración del archivo `.env`.
+
 :three: Comprobar que `ads.csv` se encuentre en el directorio del proyecto.
+
 :four: Ejecutar el notebook `charts_project.ipynb`.
 
 Para ejecutar el notebook mediante línea de comandos:
